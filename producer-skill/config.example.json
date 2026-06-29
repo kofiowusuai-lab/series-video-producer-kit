@@ -1,0 +1,32 @@
+{
+  "base_url_env": "WM_BASE",
+  "basic_auth": {
+    "user_env": "WM_USER",
+    "pass_env": "WM_PASS"
+  },
+  "storage": {
+    "supabase_url_env": "SUPABASE_URL",
+    "bucket_env": "SUPABASE_BUCKET"
+  },
+  "series": {
+    "sample_series": {
+      "default_voice_id": "replace_with_provider_voice_id",
+      "default_voice_name": "Default Narrator",
+      "long_aspect": "16:9",
+      "short_aspect": "9:16",
+      "attach_location_plates": true
+    }
+  },
+  "guardrails": {
+    "max_episodes_per_day_per_series": 2,
+    "max_cost_usd_short": 1.0,
+    "max_cost_usd_long": 5.0,
+    "qa_max_retries_per_frame": 3,
+    "qa_max_failing_pct": 20,
+    "pause_harness_after_fail_streak": 2
+  },
+  "notifications": {
+    "telegram": false,
+    "task_monitor_cli": ""
+  }
+}
